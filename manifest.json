@@ -1,0 +1,10 @@
+{
+  "label": "Pace Assistant",
+  "packageName": "io.hammerhead.karooexttemplate",
+  "latestApkUrl": "A_COMPLETER",
+  "latestVersion": "1.0",
+  "latestVersionCode": 1,
+  "developer": "Remi Brehier",
+  "description": "Assistant de gestion de l'allure sur parcours cycliste",
+  "releaseNotes": "Première version"
+}
