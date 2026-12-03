@@ -1,10 +1,10 @@
 {
   "label": "Pace Assistant",
   "packageName": "io.hammerhead.karooexttemplate",
-  "latestApkUrl": "A_COMPLETER",
+  "latestApkUrl": "https://github.com/RemiBrehier/karoo-pace-assistant/releases/download/v1.0.0/app-debug.apk",
   "latestVersion": "1.0",
   "latestVersionCode": 1,
   "developer": "Remi Brehier",
   "description": "Assistant de gestion de l'allure sur parcours cycliste",
-  "releaseNotes": "Première version"
+  "releaseNotes": "Première version de Pace Assistant"
 }
