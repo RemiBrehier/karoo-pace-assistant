@@ -2,7 +2,21 @@
 <ExtensionInfo
     displayName="@string/extension_name"
     icon="@drawable/ic_launcher_foreground"
-    id="template-id"
-    scansDevices="false">
-    <!-- DataType ... -->
+    id="pace-assistant"
+    scansDevices="false"
+    graphical="true">
+
+    <DataType
+        typeId="target-speed"
+        displayName="@string/pace_assistant_target_speed"
+        description="@string/pace_assistant_target_speed_description"
+        graphical="true"
+        previewValue="0"
+        icon="@drawable/ic_launcher_foreground" />
+
+
+    <BonusAction
+        actionId="configure"
+        displayName="Configurer Pace Assistant" />
+
 </ExtensionInfo>

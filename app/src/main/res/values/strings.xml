@@ -1,5 +1,9 @@
 <resources>
-    <string name="app_name">template</string>
+    <string name="app_name">Karoo Pace Assistant</string>
     <string name="hello_karoo">Hello Karoo!</string>
-    <string name="extension_name">template</string>
+    <string name="extension_name">Karoo Pace Assistant</string>
+    <string name="target_speed_name">Vitesse test</string>
+    <string name="target_speed_description">Champ de test de vitesse GPS pour Karoo Pace Assistant</string>
+    <string name="pace_assistant_target_speed">Pace Assistant</string>
+    <string name="pace_assistant_target_speed_description">Assistant de gestion de vitesse sur parcours</string>
 </resources>
